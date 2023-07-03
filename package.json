@@ -1,0 +1,26 @@
+{
+  "name": "heyarpit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    
+      "start": "eleventy --serve",
+      "build": "eleventy"
+    
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vasani-arpit/heyarpit.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vasani-arpit/heyarpit/issues"
+  },
+  "homepage": "https://github.com/vasani-arpit/heyarpit#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1"
+  }
+}
