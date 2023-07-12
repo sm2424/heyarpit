@@ -1,6 +1,6 @@
-
 module.exports = function (eleventyConfig) {
 
+  
     eleventyConfig.addPassthroughCopy("./src/assets/bootstrap");
     eleventyConfig.addPassthroughCopy("./src/assets/css");
     eleventyConfig.addPassthroughCopy("./src/assets/font-awesome");
