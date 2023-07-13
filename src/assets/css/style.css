@@ -1,3 +1,9 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
 body {
     color: #fff;
     background-color: #020312;
@@ -719,13 +725,9 @@ p {
     font-size: .8125rem !important;
 }
 
-.ts-xs-text-center {}
-
 /*-------------------------------------------
   -- Title
 -------------------------------------------*/
-
-.ts-title {}
 
 .ts-title h5 {
     font-weight: normal;
@@ -1290,8 +1292,6 @@ blockquote h6 {
     background-color: transparent;
     border: none;
 }
-
-.ts-card__image {}
 
 /*-------------------------------------------
   -- Circle
@@ -2340,10 +2340,6 @@ E. Template Specific Elements
     width: .75rem;
 }
 
-.ts-time-line__horizontal .ts-time-line__item .ts-box {
-    /*triangle*/
-}
-
 .ts-time-line__horizontal .ts-time-line__item .ts-box:after {
     border-color: #fff transparent transparent transparent;
     border-style: solid;
@@ -2857,3 +2853,34 @@ E. Template Specific Elements
 .col-sm-6 code {
     color: blueviolet;
 }
+
+
+ /* ----------- FOOTER ----------- */
+
+ @media (min-width: 768px) {
+    
+    .ts-footer-row {
+       padding-left: 40px;
+    }
+}
+
+@media (min-width: 1024px) {
+    
+    .ts-footer-row {
+       padding-left: 70px;
+    }
+}
+
+ @media (min-width: 1200px) {
+    
+     .ts-footer-row {
+        padding-left: 90px;
+     }
+ }
+
+ 
+ /* -------- LAYOUTS / POSTS ------- */
+
+ .post-main {
+    padding: 130px 100px 0 100px;
+ }

@@ -1,7 +1,14 @@
 ---
-permalink: "/post/{{ title | slug }}"
+layout: 'base.njk'
+permalink: '{{ title | slug }}/index.html'
 ---
 
-<main>
-    hjygy jhgu
+<main class="post-main">
+    <div>
+
+        {{ content | safe }}
+
+    </div>
 </main>
+
+
