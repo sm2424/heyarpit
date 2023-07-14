@@ -1,3 +1,7 @@
+const embedYouTube = require("eleventy-plugin-youtube-embed");
+const pluginEmbedTweet = require("eleventy-plugin-embed-tweet");
+
+
 module.exports = function (eleventyConfig) {
 
   
@@ -9,7 +13,8 @@ module.exports = function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("./src/assets/pcss");
     eleventyConfig.addPassthroughCopy("./src/assets/php");
 
-
+    eleventyConfig.addPlugin(embedYouTube);
+    eleventyConfig.addPlugin(pluginEmbedTweet);
 
     return {
         dir: {

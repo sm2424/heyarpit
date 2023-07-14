@@ -2876,11 +2876,50 @@ E. Template Specific Elements
      .ts-footer-row {
         padding-left: 90px;
      }
+
+     .post-main {
+        padding: 130px 100px 0 100px;
+     }
  }
 
  
  /* -------- LAYOUTS / POSTS ------- */
 
  .post-main {
-    padding: 130px 100px 0 100px;
+    padding: 130px 2rem 4rem 2rem;
  }
+
+ @media (min-width: 1024px) {
+    .post-main {
+        padding: 130px 3.3rem 4rem 3.3rem;
+    }
+
+    .eleventy-plugin-youtube-embed {
+        position: absolute;
+        top: 3.5rem;
+    }
+ }
+
+ @media (min-width: 1200px) {
+    .post-main {
+        padding: 130px 4.8rem 4rem 4.8rem;
+    }
+
+    .eleventy-plugin-youtube-embed {
+        position: absolute;
+        top: 5.5rem;
+    }
+ }
+ 
+ .eleventy-plugin-youtube-embed {
+    margin-bottom: 2rem;
+ }
+
+.post-body iframe {
+    max-width: 700px;
+    max-height: 450px;
+    margin-inline: auto;
+    justify-content: center;
+}
+
+
