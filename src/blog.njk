@@ -1,0 +1,28 @@
+---
+title: blog
+layout: layouts/post.njk
+pagination:
+    data: collections
+    size: 100
+    filter:
+      - all
+      - post
+      - posts
+---
+
+
+<div class="container pt-10">
+
+    <h1 class="flex text-3xl mx-auto justify-center font-semibold capitalize text-[#2d3748] align-middle md:text-4xl md:mx-0 md:justify-start md:text-left xl:text-5xl">All Posts</h1>
+
+    
+    <ul>
+      {%- for post in collections.all -%}
+        <li>{{ post.data.title }}</li>
+      {%- endfor -%}
+    </ul>
+</div>
+
+
+  
+  

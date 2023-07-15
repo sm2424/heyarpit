@@ -1,9 +1,14 @@
 const embedYouTube = require("eleventy-plugin-youtube-embed");
-const pluginEmbedTweet = require("eleventy-plugin-embed-tweet");
-
+const embedTwitter = require("eleventy-plugin-embed-tweet");
 
 module.exports = function (eleventyConfig) {
 
+    const markdownIt = new require('markdown-it')({
+        typographer: true,
+        linkify: true,
+      });
+
+    eleventyConfig.setLibrary('md', markdownIt);
   
     eleventyConfig.addPassthroughCopy("./src/assets/bootstrap");
     eleventyConfig.addPassthroughCopy("./src/assets/css");
@@ -13,8 +18,17 @@ module.exports = function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("./src/assets/pcss");
     eleventyConfig.addPassthroughCopy("./src/assets/php");
 
+    eleventyConfig.addAsyncFilter("debug", (data) => {
+        console.log(data)
+        return data
+      });
+
+      eleventyConfig.addCollection("posts", function(collectionApi) {
+        return collectionApi.getFilteredByGlob("posts/*.md");
+      });
+
     eleventyConfig.addPlugin(embedYouTube);
-    eleventyConfig.addPlugin(pluginEmbedTweet);
+    eleventyConfig.addPlugin(embedTwitter);
 
     return {
         dir: {
