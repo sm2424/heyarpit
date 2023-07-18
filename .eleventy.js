@@ -23,10 +23,6 @@ module.exports = function (eleventyConfig) {
         return data
       });
 
-      eleventyConfig.addCollection("posts", function(collectionApi) {
-        return collectionApi.getFilteredByGlob("posts/*.md");
-      });
-
     eleventyConfig.addPlugin(embedYouTube);
     eleventyConfig.addPlugin(embedTwitter);
 

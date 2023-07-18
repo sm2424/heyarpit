@@ -1,6 +1,8 @@
 ---
 layout: 'layouts/post.njk' 
 title: post two 
+tags: post
+description: 'Dance often involves movement being taken to an extreme, with, for example, the arms being flung or stretched out, the head lifted back, and the body arched or twisted.'
 ---
 
 ## **Post Two**

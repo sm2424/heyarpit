@@ -1,6 +1,8 @@
 ---
 layout: 'layouts/post.njk' 
 title: post one 
+tags: post
+description: 'Singing is the act of creating musical sounds with the voice. A person whose profession is singing is called a singer, artist or vocalist (in jazz and/or popular music). '
 ---
 
 ## **Post One**
