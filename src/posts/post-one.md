@@ -2,7 +2,9 @@
 layout: 'layouts/post.njk' 
 title: post one 
 tags: post
-description: 'Singing is the act of creating musical sounds with the voice. A person whose profession is singing is called a singer, artist or vocalist (in jazz and/or popular music). '
+description: 'Facebook is a website which allows users, who sign-up for free profiles, to connect with friends, online.'
+coverimage: 'facebook-coverimage.jpg'
+thumbnailimage: 'facebook-thumbnail.jpg'
 ---
 
 ## **Post One**

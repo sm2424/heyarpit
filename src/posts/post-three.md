@@ -3,6 +3,8 @@ layout: 'layouts/post.njk'
 title: post three 
 tags: post
 description: 'Twitter is a free social networking site where users broadcast short posts known as tweets. These tweets can contain text, videos, photos or links.'
+coverimage: 'twitter-coverimage.jpg'
+thumbnailimage: 'twitter-thumbnail.jpg'
 ---
 
 ## **Post Three**

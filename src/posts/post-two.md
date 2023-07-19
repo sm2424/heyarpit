@@ -2,7 +2,9 @@
 layout: 'layouts/post.njk' 
 title: post two 
 tags: post
-description: 'Dance often involves movement being taken to an extreme, with, for example, the arms being flung or stretched out, the head lifted back, and the body arched or twisted.'
+description: 'Instagram is a free photo and video sharing app available on iPhone and Android.'
+coverimage: 'instagram-coverimage.jpeg'
+thumbnailimage: 'instagram-thumbnail.png'
 ---
 
 ## **Post Two**

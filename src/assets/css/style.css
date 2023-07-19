@@ -2862,6 +2862,10 @@ E. Template Specific Elements
     .ts-footer-row {
        padding-left: 40px;
     }
+
+    .post-main {
+        max-width: 77%;
+    }
 }
 
 @media (min-width: 1024px) {
@@ -2876,17 +2880,13 @@ E. Template Specific Elements
      .ts-footer-row {
         padding-left: 90px;
      }
-
-     .post-main {
-        padding: 130px 100px 0 100px;
-     }
  }
 
  
  /* -------- LAYOUTS / POSTS ------- */
 
  .post-main {
-    padding: 130px 2rem 4rem 2rem;
+    padding: 130px 1.2rem 4rem 1.2rem;
  }
 
  @media (min-width: 1024px) {
@@ -2907,7 +2907,7 @@ E. Template Specific Elements
 
     .eleventy-plugin-youtube-embed {
         position: absolute;
-        top: 5.5rem;
+        top: 4.8rem;
     }
  }
  
@@ -2915,9 +2915,14 @@ E. Template Specific Elements
     margin-bottom: 2rem;
  }
 
+ .post-body h2 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+ }
+
 .post-body iframe {
-    max-width: 700px;
-    max-height: 450px;
+    max-width: 550px;
+    max-height: 300px;
     margin-inline: auto;
     justify-content: center;
 }

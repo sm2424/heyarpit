@@ -3,9 +3,11 @@ layout: 'layouts/post.njk'
 title: post four
 tags: post
 description: 'WhatsApp About is a summary displayed on the profile of the account. It allows WhatsApp users to use text, quotes, emojis, and other characters to feed in the bio section.'
+coverimage: 'whatsaap-coverimage.jpg'
+thumbnailimage: 'whatsaap-thumbnail.png'
 ---
 
-## **Post Four -4**
+## **Post Four**
 
 Lorem ipsum dolor sit amet consectetur adipisicing elit. In vel quisquam praesentium quae cum ipsa id nisi earum quia voluptatem aperiam delectus architecto quidem nesciunt, accusantium porro eligendi, facilis magnam saepe hic illum. Est sapiente ipsam itaque accusantium nemo labore laudantium dolorum dicta aut, eum excepturi recusandae cum explicabo? Aperiam eligendi temporibus voluptatibus voluptas! Eius consectetur quod nulla rem magnam illo consequuntur ex, accusamus et impedit facilis reiciendis asperiores sed maxime vel obcaecati, molestiae provident modi iste possimus omnis illum! Ab beatae quidem magnam cupiditate maxime, doloribus illo, a porro officiis maiores sunt perferendis. Temporibus dolore incidunt laudantium quasi alias?
 

@@ -1,14 +1,17 @@
 ---
-title: 'blog'
+title: blog
 layout: 'layouts/post.njk'
+description: 'A blog is an online journal or informational website run by an individual, group, or corporation that offers regularly updated content (blog post) about a topic.'
+coverimage: 'blog-coverimage.jpg'
+thumbnailimage: 'blog-thumbnail.png'
 ---
 
 <div class="pt-10">
 
     <h1 class="text-3xl mx-auto justify-center font-semibold capitalize text-white align-middle md:text-4xl md:mx-0 md:justify-start md:text-left xl:text-5xl">All Posts</h1>
-    <ul class="pt-4 grid gap-3.5 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 md:pt-10">
+    <ul class="bg-transparent pt-4 grid gap-3.5 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 md:pt-10">
       {%- for post in collections.post -%}
-        <li class="bg-white rounded-md px-3 pt-4">
+        <li class="bg-white rounded-md px-3 pt-4 list-none hover:shadow-md hover:shadow-gray-400 hover:translate-y-[-0.25rem]">
           <h4 class="text-black">
             {{ post.data.title }}
           </h4>
