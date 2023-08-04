@@ -1,3 +1,9 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
 body {
     color: #fff;
     background-color: #020312;
@@ -719,13 +725,9 @@ p {
     font-size: .8125rem !important;
 }
 
-.ts-xs-text-center {}
-
 /*-------------------------------------------
   -- Title
 -------------------------------------------*/
-
-.ts-title {}
 
 .ts-title h5 {
     font-weight: normal;
@@ -1290,8 +1292,6 @@ blockquote h6 {
     background-color: transparent;
     border: none;
 }
-
-.ts-card__image {}
 
 /*-------------------------------------------
   -- Circle
@@ -2340,10 +2340,6 @@ E. Template Specific Elements
     width: .75rem;
 }
 
-.ts-time-line__horizontal .ts-time-line__item .ts-box {
-    /*triangle*/
-}
-
 .ts-time-line__horizontal .ts-time-line__item .ts-box:after {
     border-color: #fff transparent transparent transparent;
     border-style: solid;
@@ -2857,3 +2853,78 @@ E. Template Specific Elements
 .col-sm-6 code {
     color: blueviolet;
 }
+
+
+ /* ----------- FOOTER ----------- */
+
+ @media (min-width: 768px) {
+    
+    .ts-footer-row {
+       padding-left: 40px;
+    }
+
+    .post-main {
+        max-width: 77%;
+    }
+}
+
+@media (min-width: 1024px) {
+    
+    .ts-footer-row {
+       padding-left: 70px;
+    }
+}
+
+ @media (min-width: 1200px) {
+    
+     .ts-footer-row {
+        padding-left: 90px;
+     }
+ }
+
+ 
+ /* -------- LAYOUTS / POSTS ------- */
+
+ .post-main {
+    padding: 130px 1.2rem 4rem 1.2rem;
+ }
+
+ @media (min-width: 1024px) {
+    .post-main {
+        padding: 130px 3.3rem 4rem 3.3rem;
+    }
+
+    .eleventy-plugin-youtube-embed {
+        position: absolute;
+        top: 3.5rem;
+    }
+ }
+
+ @media (min-width: 1200px) {
+    .post-main {
+        padding: 130px 4.8rem 4rem 4.8rem;
+    }
+
+    .eleventy-plugin-youtube-embed {
+        position: absolute;
+        top: 4.8rem;
+    }
+ }
+ 
+ .eleventy-plugin-youtube-embed {
+    margin-bottom: 2rem;
+ }
+
+ .post-body h2 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+ }
+
+.post-body iframe {
+    max-width: 550px;
+    max-height: 300px;
+    margin-inline: auto;
+    justify-content: center;
+}
+
+

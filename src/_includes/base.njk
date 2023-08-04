@@ -14,31 +14,51 @@
     <link rel="stylesheet" href="/assets/css/owl.carousel.min.css">
     <link rel="stylesheet" href="/assets/css/style.css">
 
-    <title>Selfer - Personal Portfolio Template</title>
+    <!-- Primary Meta Tags -->
+    <title> {{ title }} </title>
+    <meta name="title" content="{{ title }}" />
+    <meta name="description" content="{{ description }}" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://metatags.io" />
+    <meta property="og:title" content="{{ title }}" />
+    <meta property="og:description" content="{{ description }}" />
+    <meta property="og:image" content="/assets/img/{{ coverimage }}" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://metatags.io" />
+    <meta property="twitter:title" content="{{ title }}" />
+    <meta property="twitter:description" content="{{ description }}" />
+    <meta property="twitter:image" content="/assets/img/{{ thumbnailimage }}" />
+
+    <!-- Meta Tags Generated with https://metatags.io -->
 
 </head>
 
-<body data-spy="scroll" data-target=".navbar" class="has-loading-screen">
+    <body data-spy="scroll" data-target=".navbar" class="has-loading-screen">
 
+        {% include 'header.njk' %} 
 		{{ content | safe }}
+        {% include 'footer.njk' %}
 
     
 
-<script src="/assets/js/custom.hero.js"></script>
-<script src="/assets/js/jquery-3.3.1.min.js"></script>
-<script src="/assets/js/popper.min.js"></script>
-<script src="/assets/bootstrap/js/bootstrap.min.js"></script>
-<script src="/assets/js/imagesloaded.pkgd.min.js"></script>
-<script src="/assets/js/isInViewport.jquery.js"></script>
-<script src="/assets/js/jquery.magnific-popup.min.js"></script>
-<script src="/assets/js/scrolla.jquery.min.js"></script>
-<script src="/assets/js/jquery.validate.min.js"></script>
-<script src="/assets/js/jquery-validate.bootstrap-tooltip.min.js"></script>
-<script src="/assets/js/odometer.min.js"></script>
-<script src="/assets/js/owl.carousel.min.js"></script>
-<script src="/assets/js/custom.js"></script>
+        <script src="/assets/js/custom.hero.js"></script>
+        <script src="/assets/js/jquery-3.3.1.min.js"></script>
+        <script src="/assets/js/popper.min.js"></script>
+        <script src="/assets/bootstrap/js/bootstrap.min.js"></script>
+        <script src="/assets/js/imagesloaded.pkgd.min.js"></script>
+        <script src="/assets/js/isInViewport.jquery.js"></script>
+        <script src="/assets/js/jquery.magnific-popup.min.js"></script>
+        <script src="/assets/js/scrolla.jquery.min.js"></script>
+        <script src="/assets/js/jquery.validate.min.js"></script>
+        <script src="/assets/js/jquery-validate.bootstrap-tooltip.min.js"></script>
+        <script src="/assets/js/odometer.min.js"></script>
+        <script src="/assets/js/owl.carousel.min.js"></script>
+        <script src="/assets/js/custom.js"></script>
 
-</body>
-
+    </body>
 </html>
 
