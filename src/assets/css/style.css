@@ -2861,6 +2861,7 @@ E. Template Specific Elements
     
     .ts-footer-row {
        padding-left: 40px;
+       justify-content: space-evenly;
     }
 
     .post-main {
@@ -2871,14 +2872,14 @@ E. Template Specific Elements
 @media (min-width: 1024px) {
     
     .ts-footer-row {
-       padding-left: 70px;
+       padding-left: 60px;
     }
 }
 
  @media (min-width: 1200px) {
     
      .ts-footer-row {
-        padding-left: 90px;
+        padding-left: 95px;
      }
  }
 
