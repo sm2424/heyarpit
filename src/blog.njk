@@ -1,20 +1,20 @@
 ---
 title: blog
-layout: 'layouts/post.njk'
+layout: 'base.njk'
 description: 'A blog is an online journal or informational website run by an individual, group, or corporation that offers regularly updated content (blog post) about a topic.'
 coverimage: 'blog-coverimage.jpg'
 thumbnailimage: 'blog-thumbnail.png'
 ---
 
-<div class="pt-10 mx-auto justify-center">
+<div class="py-10 mx-auto justify-center mt-24 md:mt-32">
 
     <h1 class="text-3xl mx-auto justify-center text-center capitalize text-white align-middle md:text-4xl xl:text-5xl">All Posts</h1>
-    
-    <!-- <ul class="bg-transparent pt-4 grid gap-3.5 md:pt-10">
-      {%- for post in collections.post -%}
+
+    <!-- <ul class="bg-transparent pt-4 grid md:grid-cols-4 gap-3.5 md:pt-10">
+      {%- for post in collections.all -%}
         <li class="bg-white cursor-pointer rounded-md px-3 pt-4 list-none hover:shadow-md hover:shadow-gray-400 hover:translate-y-[-0.25rem]">
          <a href="">
-          <h4 class="text-black">
+          <h4 class="">
              {{ post.data.title }}
            </h4>
          </a>
@@ -22,27 +22,33 @@ thumbnailimage: 'blog-thumbnail.png'
             
       {%- endfor -%}
     </ul> -->
-
+{{ collections.all[0].content | log }}
     <ul class="bg-transparent max-w-[670px] mx-auto pt-4 grid gap-3.5 md:pt-10">
+      {%- for post in collections.all -%}
       <li class="bg-neutral-900 relative rounded-md pl-5 pr-4 py-4 list-none hover:shadow-md hover:shadow-gray-600 hover:translate-y-[-0.25rem]">
         <div>
           <div>
-            <h2 class="text-left mb-1 text-xl font-medium">Post One 111111111111</h2>
+            <h2 class="text-left mb-1 text-xl font-medium">{{ post.data.title }}</h2>
           </div>
           <div class="flex space-x-2 mb-1 py-1">
             <div class="max-w-[35px]">
               <img class="rounded-full" src="/assets/img/person.jpg" alt="image">
             </div>
             <div>
-              <p class="m-0 text-sm" style="line-height: 1;">Conner Ow</p>
-              <p class="m-0 text-[10.5px]">Aug 6 (1 day ago)</p>
+              <p class="m-0 text-sm" style="line-height: 1;">{{ post.data.author }}</p>
+              <p class="m-0 text-[10.5px]">{{ post.data.date | formatedDate }} (1 day ago)</p>
             </div>
           </div>
-          <div class="flex flex-wrap space-x-3 text-xs opacity-60 mb-3">
-            <div>#javascript</div>
+          <div class="text-xs opacity-60 mb-3">
+            <div class="space-y-5 sm:space-y-0 flex flex-wrap space-x-3">
+              {% for topic in post.data.tags %}
+                <a class="text-white" href="">#{{ topic }}</a>
+              {% endfor %}
+          </div>
+            <!-- <div>#javascript</div>
             <div>#tutorial</div>
             <div>#progamming</div>
-            <div>#ai</div>
+            <div>#ai</div> -->
           </div>
           <div>
             <div class="md:flex space-y-3 relative text-xs md:space-y-0 md:space-x-14">
@@ -59,7 +65,7 @@ thumbnailimage: 'blog-thumbnail.png'
                 <span>3 Comments</span>
               </div> -->
               <div class="absolute right-0 bottom-0 opacity-60 flex space-x-1.5">
-                <span>3 min read</span>
+                <span>{{ post.content | log }}</span>
                 <img src="/assets/img/bookmark-outline.svg" alt="bookmark icon">
               </div>
             </div>
@@ -67,140 +73,9 @@ thumbnailimage: 'blog-thumbnail.png'
         </div>
         <a class="absolute top-0 left-0 min-w-full min-h-full" href="/post-one/"></a>
       </li>
+      {%- endfor -%}
 
-      <li class="bg-neutral-900 relative cursor-pointer rounded-md pl-5 pr-4 py-4 list-none hover:shadow-md hover:shadow-gray-600 hover:translate-y-[-0.25rem]">
-        <div>
-          <div>
-            <h2 class="text-left mb-1 text-xl font-medium">Post Two 22222222222222222222</h2>
-          </div>
-          <div class="flex space-x-2 mb-1 py-1">
-            <div class="max-w-[35px]">
-              <img class="rounded-full" src="/assets/img/person.jpg" alt="image">
-            </div>
-            <div>
-              <p class="m-0 text-sm" style="line-height: 1;">Conner Ow</p>
-              <p class="m-0 text-[10.5px]">Aug 6 (1 day ago)</p>
-            </div>
-          </div>
-          <div class="flex flex-wrap space-x-3 text-xs opacity-60 mb-3">
-            <div>#javascript</div>
-            <div>#tutorial</div>
-            <div>#progamming</div>
-            <div>#ai</div>
-          </div>
-          <div>
-            <div class="md:flex space-y-3 flex-wrap relative text-xs md:space-y-0 md:space-x-14">
-              <div class="flex space-x-1.5">
-                <div class="-space-x-3">
-                  <span class="max-w-fit">😊</span>
-                  <span class="max-w-fit">🙂</span> 
-                  <span class="max-w-fit">🔥</span>
-                </div>
-                <span class="opacity-60">3 reactions</span>
-              </div>
-              <!-- <div class="opacity-60 flex space-x-1.5">
-                <img src="/assets/img/comment-12-regular.svg" alt="image">
-                <span>3 Comments</span>
-              </div> -->
-              <div class="absolute right-0 bottom-0 opacity-60 flex space-x-1.5">
-                <span>3 min read</span>
-                <img src="/assets/img/bookmark-outline.svg" alt="bookmark icon">
-              </div>
-            </div>
-          </div>
-        </div>
-        <a class="absolute top-0 left-0 min-w-full min-h-full" href="/post-two/"></a>
-      </li>
-
-      <li class="bg-neutral-900 relative cursor-pointer rounded-md pl-5 pr-4 py-4 list-none hover:shadow-md hover:shadow-gray-600 hover:translate-y-[-0.25rem]">
-        <div>
-          <div>
-            <h2 class="text-left mb-1 text-xl font-medium">Post Three 333333333333333333</h2>
-          </div>
-          <div class="flex space-x-2 mb-1 py-1">
-            <div class="max-w-[35px]">
-              <img class="rounded-full" src="/assets/img/person.jpg" alt="image">
-            </div>
-            <div>
-              <p class="m-0 text-sm" style="line-height: 1;">Conner Ow</p>
-              <p class="m-0 text-[10.5px]">Aug 6 (1 day ago)</p>
-            </div>
-          </div>
-          <div class="flex flex-wrap space-x-3 text-xs opacity-60 mb-3">
-            <div>#javascript</div>
-            <div>#tutorial</div>
-            <div>#progamming</div>
-            <div>#ai</div>
-          </div>
-          <div>
-            <div class="md:flex space-y-3 flex-wrap relative text-xs md:space-y-0 md:space-x-14">
-              <div class="flex space-x-1.5">
-                <div class="-space-x-3">
-                  <span class="max-w-fit">😊</span>
-                  <span class="max-w-fit">🙂</span> 
-                  <span class="max-w-fit">🔥</span>
-                </div>
-                <span class="opacity-60">3 reactions</span>
-              </div>
-              <!-- <div class="opacity-60 flex space-x-1.5">
-                <img src="/assets/img/comment-12-regular.svg" alt="image">
-                <span>3 Comments</span>
-              </div> -->
-              <div class="absolute right-0 bottom-0 opacity-60 flex space-x-1.5">
-                <span>3 min read</span>
-                <img src="/assets/img/bookmark-outline.svg" alt="bookmark icon">
-              </div>
-            </div>
-          </div>
-        </div>
-        <a class="absolute top-0 left-0 min-w-full min-h-full" href="/post-three/"></a>
-      </li>
-
-      <li class="bg-neutral-900 relative cursor-pointer rounded-md pl-5 pr-4 py-4 list-none hover:shadow-md hover:shadow-gray-600 hover:translate-y-[-0.25rem]">
-        <div>
-          <div>
-            <h2 class="text-left mb-1 text-xl font-medium">Post Four 444444444444444444444</h2>
-          </div>
-          <div class="flex space-x-2 mb-1 py-1">
-            <div class="max-w-[35px]">
-              <img class="rounded-full" src="/assets/img/person.jpg" alt="image">
-            </div>
-            <div>
-              <p class="m-0 text-sm" style="line-height: 1;">Conner Ow</p>
-              <p class="m-0 text-[10.5px]">Aug 6 (1 day ago)</p>
-            </div>
-          </div>
-          <div class="flex flex-wrap space-x-3 text-xs opacity-60 mb-3">
-            <div>#javascript</div>
-            <div>#tutorial</div>
-            <div>#progamming</div>
-            <div>#ai</div>
-          </div>
-          <div>
-            <div class="md:flex space-y-3 flex-wrap relative text-xs md:space-y-0 md:space-x-14">
-              <div class="flex space-x-1.5">
-                <div class="-space-x-3">
-                  <span class="max-w-fit">😊</span>
-                  <span class="max-w-fit">🙂</span> 
-                  <span class="max-w-fit">🔥</span>
-                </div>
-                <span class="opacity-60">3 reactions</span>
-              </div>
-              <!-- <div class="opacity-60 flex space-x-1.5">
-                <img src="/assets/img/comment-12-regular.svg" alt="image">
-                <span>3 Comments</span>
-              </div> -->
-              <div class="absolute right-0 bottom-0 opacity-60 flex space-x-1.5">
-                <span>3 min read</span>
-                <img src="/assets/img/bookmark-outline.svg" alt="bookmark icon">
-              </div>
-            </div>
-          </div>
-        </div>
-        <a class="absolute top-0 left-0 min-w-full min-h-full" href="/post-four/"></a>
-      </li>
-    </ul>
-
+    </ul>  
 </div>
 
 

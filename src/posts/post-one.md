@@ -1,7 +1,9 @@
 ---
 layout: 'layouts/post.njk' 
 title: post one 
-tags: post
+date: "2022-08-06"
+author: Conner Ow
+tags: ['javascript', 'tutorial', 'ai']
 description: 'Facebook is a website which allows users, who sign-up for free profiles, to connect with friends, online.'
 coverimage: 'facebook-coverimage.jpg'
 thumbnailimage: 'facebook-thumbnail.jpg'

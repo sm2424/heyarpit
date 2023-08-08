@@ -1,7 +1,9 @@
 ---
 layout: 'layouts/post.njk' 
 title: post three 
-tags: post
+author: Vineet Prasad
+date: "2022-02-10"
+tags: ['webdev', 'react', 'programming']
 description: 'Twitter is a free social networking site where users broadcast short posts known as tweets. These tweets can contain text, videos, photos or links.'
 coverimage: 'twitter-coverimage.jpg'
 thumbnailimage: 'twitter-thumbnail.jpg'

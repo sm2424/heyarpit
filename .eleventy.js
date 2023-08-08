@@ -1,3 +1,5 @@
+const readingTime = require('eleventy-plugin-reading-time');
+const date = require('./src/filters/date');
 const embedYouTube = require("eleventy-plugin-youtube-embed");
 const embedTwitter = require("eleventy-plugin-embed-tweet");
 
@@ -22,7 +24,9 @@ module.exports = function (eleventyConfig) {
         console.log(data)
         return data
       });
-
+    
+    eleventyConfig.addPlugin(readingTime);
+    eleventyConfig.addFilter("formatedDate", date);
     eleventyConfig.addPlugin(embedYouTube);
     eleventyConfig.addPlugin(embedTwitter);
 

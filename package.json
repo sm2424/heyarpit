@@ -4,9 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "eleventy --serve",
+    "start": "concurrently npm:css npm:dev",
+    "dev": "eleventy --serve",
     "build": "eleventy",
-    "css":"tailwindcss -i src/assets/css/style.css -o public/assets/css/style.css -w"
+    "css": "tailwindcss -i src/assets/css/style.css -o public/assets/css/style.css -w"
   },
   "repository": {
     "type": "git",
@@ -22,12 +23,16 @@
   "devDependencies": {
     "@11ty/eleventy": "^2.0.1",
     "autoprefixer": "^10.4.14",
+    "concurrently": "^8.2.0",
+    "nunjucks-date-filter": "^0.1.1",
     "postcss": "^8.4.25",
     "tailwindcss": "^3.3.3"
   },
   "dependencies": {
     "eleventy-plugin-embed-tweet": "^0.3.3",
+    "eleventy-plugin-reading-time": "^0.0.1",
     "eleventy-plugin-youtube-embed": "^1.9.0",
+    "reading-time": "^1.5.0",
     "yarn": "^1.22.19"
   }
 }
