@@ -22,8 +22,8 @@ thumbnailimage: 'blog-thumbnail.png'
             
       {%- endfor -%}
     </ul> -->
-{{ collections.all[0].content | log }}
-    <ul class="bg-transparent max-w-[670px] mx-auto pt-4 grid gap-3.5 md:pt-10">
+<!-- {{ collections.all[0].content | log }} -->
+    <ul class="bg-transparent max-w-[670px] list-none mx-auto pt-4 grid gap-3.5 md:pt-10">
       {%- for post in collections.all -%}
       <li class="bg-neutral-900 relative rounded-md pl-5 pr-4 py-4 list-none hover:shadow-md hover:shadow-gray-600 hover:translate-y-[-0.25rem]">
         <div>
@@ -45,10 +45,6 @@ thumbnailimage: 'blog-thumbnail.png'
                 <a class="text-white" href="">#{{ topic }}</a>
               {% endfor %}
           </div>
-            <!-- <div>#javascript</div>
-            <div>#tutorial</div>
-            <div>#progamming</div>
-            <div>#ai</div> -->
           </div>
           <div>
             <div class="md:flex space-y-3 relative text-xs md:space-y-0 md:space-x-14">
@@ -65,7 +61,7 @@ thumbnailimage: 'blog-thumbnail.png'
                 <span>3 Comments</span>
               </div> -->
               <div class="absolute right-0 bottom-0 opacity-60 flex space-x-1.5">
-                <span>{{ post.content | log }}</span>
+                <span>3 min read</span>
                 <img src="/assets/img/bookmark-outline.svg" alt="bookmark icon">
               </div>
             </div>
