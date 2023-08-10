@@ -4,10 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "concurrently npm:css npm:dev",
+    "start": "concurrently npm:dev",
     "dev": "eleventy --serve",
-    "build": "eleventy",
-    "css": "tailwindcss -i src/assets/css/style.css -o public/assets/css/style.css -w"
+    "build": "eleventy"
   },
   "repository": {
     "type": "git",
@@ -25,8 +24,7 @@
     "autoprefixer": "^10.4.14",
     "concurrently": "^8.2.0",
     "nunjucks-date-filter": "^0.1.1",
-    "postcss": "^8.4.25",
-    "tailwindcss": "^3.3.3"
+    "postcss": "^8.4.25"
   },
   "dependencies": {
     "eleventy-plugin-embed-tweet": "^0.3.3",

@@ -6,7 +6,7 @@ coverimage: 'blog-coverimage.jpg'
 thumbnailimage: 'blog-thumbnail.png'
 ---
 
-<div class="py-10 mx-auto justify-center mt-24 md:mt-32">
+<div class="blog-main py-10 mx-auto justify-center mt-24 md:mt-32">
 
     <h1 class="text-3xl mx-auto justify-center text-center capitalize text-white align-middle md:text-4xl xl:text-5xl">All Posts</h1>
 
@@ -23,23 +23,23 @@ thumbnailimage: 'blog-thumbnail.png'
       {%- endfor -%}
     </ul> -->
 <!-- {{ collections.all[0].content | log }} -->
-    <ul class="bg-transparent max-w-[670px] list-none mx-auto pt-4 grid gap-3.5 md:pt-10">
+    <ul class="post-list bg-transparent max-w-[670px] list-none mx-auto pt-4 grid gap-3.5 md:pt-10">
       {%- for post in collections.all -%}
       <li class="bg-neutral-900 relative rounded-md pl-5 pr-4 py-4 list-none hover:shadow-md hover:shadow-gray-600 hover:translate-y-[-0.25rem]">
         <div>
           <div>
             <h2 class="text-left mb-1 text-xl font-medium">{{ post.data.title }}</h2>
           </div>
-          <div class="flex space-x-2 mb-1 py-1">
-            <div class="max-w-[35px]">
-              <img class="rounded-full" src="/assets/img/person.jpg" alt="image">
+          <div class="user-profile flex space-x-2 mb-1 py-1">
+            <div class="profile-pic max-w-[35px]">
+              <img class="rounded-full" src="/assets/img/person.jpg" alt="image" width="35">
             </div>
-            <div>
-              <p class="m-0 text-sm" style="line-height: 1;">{{ post.data.author }}</p>
-              <p class="m-0 text-[10.5px]">{{ post.data.date | formatedDate }} (1 day ago)</p>
+            <div class="post-author-date">
+              <p class="post-author m-0 text-sm" style="line-height: 1;">{{ post.data.author }}</p>
+              <p class="post-date m-0 text-[10.5px]">{{ post.data.date | formatedDate }} (1 day ago)</p>
             </div>
           </div>
-          <div class="text-xs opacity-60 mb-3">
+          <div class="post-tags text-xs opacity-60 mb-3">
             <div class="space-y-5 sm:space-y-0 flex flex-wrap space-x-3">
               {% for topic in post.data.tags %}
                 <a class="text-white" href="">#{{ topic }}</a>
@@ -47,20 +47,20 @@ thumbnailimage: 'blog-thumbnail.png'
           </div>
           </div>
           <div>
-            <div class="md:flex space-y-3 relative text-xs md:space-y-0 md:space-x-14">
+            <div class="reaction md:flex space-y-3 relative text-xs md:space-y-0 md:space-x-14">
               <div class="flex space-x-1.5">
                 <div class="-space-x-3">
                   <span class="max-w-fit">😊</span>
                   <span class="max-w-fit">🙂</span> 
                   <span class="max-w-fit">🔥</span>
                 </div>
-                <span class="opacity-60">3 reactions</span>
+                <span class="react-last opacity-60">3 reactions</span>
               </div>
               <!-- <div class="opacity-60 flex space-x-1.5">
                 <img src="/assets/img/comment-12-regular.svg" alt="image">
                 <span>3 Comments</span>
               </div> -->
-              <div class="absolute right-0 bottom-0 opacity-60 flex space-x-1.5">
+              <div class="reading-time absolute right-0 bottom-0 opacity-60 flex space-x-1.5">
                 <span>3 min read</span>
                 <img src="/assets/img/bookmark-outline.svg" alt="bookmark icon">
               </div>

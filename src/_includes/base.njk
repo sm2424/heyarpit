@@ -38,10 +38,12 @@
 </head>
 
     <body data-spy="scroll" data-target=".navbar" class="has-loading-screen">
+        <div class="ts-page-wrapper" id="page-top">
+            {% include 'header.njk' %} 
+            {{ content | safe }}
+            {% include 'footer.njk' %}
+        </div>
 
-        {% include 'header.njk' %} 
-		{{ content | safe }}
-        {% include 'footer.njk' %}
 
     
 
