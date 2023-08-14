@@ -2973,11 +2973,14 @@ E. Template Specific Elements
     background: transparent;
     max-width: 670px;
     margin-inline: auto;
+    /* justify-content: center; */
     display: grid;
     gap: 14px;
+    padding: 0 1rem;
 }
 
 .post-list li {
+    min-width: 100%;
     background: #252525;
     position: relative;
     border-radius: 6px;

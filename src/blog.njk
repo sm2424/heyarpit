@@ -6,9 +6,9 @@ coverimage: 'blog-coverimage.jpg'
 thumbnailimage: 'blog-thumbnail.png'
 ---
 
-<div class="blog-main py-10 mx-auto justify-center mt-24 md:mt-32">
+<div class="blog-main container py-10 mt-24 md:mt-32">
 
-    <h1 class="text-3xl mx-auto justify-center text-center capitalize text-white align-middle md:text-4xl xl:text-5xl">All Posts</h1>
+    <h1 class="text-3xl text-center capitalize text-white align-middle md:text-4xl xl:text-5xl">All Posts</h1>
 
     <!-- <ul class="bg-transparent pt-4 grid md:grid-cols-4 gap-3.5 md:pt-10">
       {%- for post in collections.all -%}
@@ -25,7 +25,8 @@ thumbnailimage: 'blog-thumbnail.png'
 <!-- {{ collections.all[0].content | log }} -->
     <ul class="post-list bg-transparent max-w-[670px] list-none mx-auto pt-4 grid gap-3.5 md:pt-10">
       {%- for post in collections.all -%}
-      <li class="bg-neutral-900 relative rounded-md pl-5 pr-4 py-4 list-none hover:shadow-md hover:shadow-gray-600 hover:translate-y-[-0.25rem]">
+      <li class="bg-neutral-900 relative rounded-md py-4 list-none hover:shadow-md hover:shadow-gray-600 hover:translate-y-[-0.25rem]">
+        <a class="text-white" href="{{ post.url | url }}">
         <div>
           <div>
             <h2 class="text-left mb-1 text-xl font-medium">{{ post.data.title }}</h2>
@@ -42,7 +43,7 @@ thumbnailimage: 'blog-thumbnail.png'
           <div class="post-tags text-xs opacity-60 mb-3">
             <div class="space-y-5 sm:space-y-0 flex flex-wrap space-x-3">
               {% for topic in post.data.tags %}
-                <a class="text-white" href="">#{{ topic }}</a>
+                <a class="text-white" href="/topic/{{topic}}">#{{ topic }}</a>
               {% endfor %}
           </div>
           </div>
@@ -60,14 +61,15 @@ thumbnailimage: 'blog-thumbnail.png'
                 <img src="/assets/img/comment-12-regular.svg" alt="image">
                 <span>3 Comments</span>
               </div> -->
-              <div class="reading-time absolute right-0 bottom-0 opacity-60 flex space-x-1.5">
+              <!-- <div class="reading-time absolute right-0 bottom-0 opacity-60 flex space-x-1.5">
                 <span>3 min read</span>
                 <img src="/assets/img/bookmark-outline.svg" alt="bookmark icon">
-              </div>
+              </div> -->
             </div>
           </div>
         </div>
         <a class="absolute top-0 left-0 min-w-full min-h-full" href="/post-one/"></a>
+      </a>
       </li>
       {%- endfor -%}
 
