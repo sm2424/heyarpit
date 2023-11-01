@@ -1673,7 +1673,7 @@ ul.ts-list-colored-bullets li:before {
   -- Loading Screen
 -------------------------------------------*/
 
-body.has-loading-screen:before {
+/* body.has-loading-screen:before {
     background-color: #000;
     content: "";
     height: 100%;
@@ -1684,9 +1684,9 @@ body.has-loading-screen:before {
     z-index: 9999;
     transition: 1.5s ease;
     opacity: 1;
-}
+} */
 
-body.has-loading-screen:after {
+/* body.has-loading-screen:after {
     content: url("../../assets/img/loading.svg");
     height: 2.5rem;
     width: 2.5rem;
@@ -1700,16 +1700,16 @@ body.has-loading-screen:after {
     transition: 1.5s ease;
     top: 0;
     z-index: 10000;
-}
+} */
 
-body.has-loading-screen.loading-done:before {
+/* body.has-loading-screen.loading-done:before {
     width: 0;
 }
 
 body.has-loading-screen.loading-done:after {
     transform: scale(0);
     opacity: 0;
-}
+} */
 
 /*-------------------------------------------
   -- Map
