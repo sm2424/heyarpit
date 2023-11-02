@@ -1,16 +1,17 @@
 ---
 title: blog
 layout: 'base.njk'
-description: 'A blog is an online journal or informational website run by an individual, group, or corporation that offers regularly updated content (blog post) about a topic.'
+description: 'A blog is an online journal or informational website run by an individual, group, or corporation that
+offers regularly updated content (blog post) about a topic.'
 coverimage: 'blog-coverimage.jpg'
 thumbnailimage: 'blog-thumbnail.png'
 ---
 
 <div class="blog-main container py-10 mt-24 md:mt-32">
 
-    <h1 class="text-3xl text-center capitalize text-white align-middle md:text-4xl xl:text-5xl">All Posts</h1>
+  <h1 class="text-3xl text-center capitalize text-white align-middle md:text-4xl xl:text-5xl">All Posts</h1>
 
-    <!-- <ul class="bg-transparent pt-4 grid md:grid-cols-4 gap-3.5 md:pt-10">
+  <!-- <ul class="bg-transparent pt-4 grid md:grid-cols-4 gap-3.5 md:pt-10">
       {%- for post in collections.all -%}
         <li class="bg-white cursor-pointer rounded-md px-3 pt-4 list-none hover:shadow-md hover:shadow-gray-400 hover:translate-y-[-0.25rem]">
          <a href="">
@@ -22,11 +23,13 @@ thumbnailimage: 'blog-thumbnail.png'
             
       {%- endfor -%}
     </ul> -->
-<!-- {{ collections.all[0].content | log }} -->
-    <ul class="post-list bg-transparent max-w-[670px] list-none mx-auto pt-4 grid gap-3.5 md:pt-10">
-      {%- for post in collections.all -%}
-      <li class="bg-neutral-900 relative rounded-md py-4 list-none hover:shadow-md hover:shadow-gray-600 hover:translate-y-[-0.25rem]">
-        <a class="text-white" href="{{ post.url | url }}">
+  <!-- {{ collections.all[0].content | log }} -->
+
+  <ul class="post-list bg-transparent max-w-[670px] list-none mx-auto pt-4 grid gap-3.5 md:pt-10">
+    {%- for post in collections.all -%}
+    <li
+      class="bg-neutral-900 relative rounded-md py-4 list-none hover:shadow-md hover:shadow-gray-600 hover:translate-y-[-0.25rem]">
+      <a class="text-white" href="{{ post.url | url }}">
         <div>
           <div>
             <h2 class="text-left mb-1 text-xl font-medium">{{ post.data.title }}</h2>
@@ -43,16 +46,16 @@ thumbnailimage: 'blog-thumbnail.png'
           <div class="post-tags text-xs opacity-60 mb-3">
             <div class="space-y-5 sm:space-y-0 flex flex-wrap space-x-3">
               {% for topic in post.data.tags %}
-                <a class="text-white" href="/topic/{{topic}}">#{{ topic }}</a>
+              <a class="text-white" href="/topic/{{topic}}">#{{ topic }}</a>
               {% endfor %}
-          </div>
+            </div>
           </div>
           <div>
             <div class="reaction md:flex space-y-3 relative text-xs md:space-y-0 md:space-x-14">
               <div class="flex space-x-1.5">
                 <div class="-space-x-3">
                   <span class="max-w-fit">😊</span>
-                  <span class="max-w-fit">🙂</span> 
+                  <span class="max-w-fit">🙂</span>
                   <span class="max-w-fit">🔥</span>
                 </div>
                 <span class="react-last opacity-60">3 reactions</span>
@@ -70,12 +73,8 @@ thumbnailimage: 'blog-thumbnail.png'
         </div>
         <a class="absolute top-0 left-0 min-w-full min-h-full" href="/post-one/"></a>
       </a>
-      </li>
-      {%- endfor -%}
+    </li>
+    {%- endfor -%}
 
-    </ul>  
+  </ul>
 </div>
-
-
-  
-  
