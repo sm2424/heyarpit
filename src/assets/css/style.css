@@ -2800,7 +2800,6 @@ E. Template Specific Elements
 @media (min-width: 768px) {
     
     .ts-footer-row {
-       padding-left: 40px;
        justify-content: space-evenly;
     }
 
@@ -2809,25 +2808,17 @@ E. Template Specific Elements
     }
 }
 
-@media (min-width: 1024px) {
-    
-    .ts-footer-row {
-       padding-left: 60px;
-    }
-}
-
- @media (min-width: 1200px) {
-    
-     .ts-footer-row {
-        padding-left: 95px;
-     }
- }
-
- 
  /* -------- LAYOUTS / POSTS ------- */
 
  .post-main {
-    padding: 130px 1.2rem 4rem 1.2rem;
+    padding: 110px 1.2rem 4rem 1.2rem;
+ }
+
+ .eleventy-plugin-youtube-embed {
+    margin-bottom: 2rem;
+    padding: 0%;
+    max-width: 100%;
+    max-height: 400px;
  }
 
  @media (min-width: 1024px) {
@@ -2836,9 +2827,9 @@ E. Template Specific Elements
     }
 
     .eleventy-plugin-youtube-embed {
-        position: absolute;
-        top: 3.5rem;
-    }
+        margin-top: 40px;
+        margin-bottom: -5.5rem;
+     }
  }
 
  @media (min-width: 1200px) {
@@ -2847,22 +2838,18 @@ E. Template Specific Elements
     }
 
     .eleventy-plugin-youtube-embed {
-        position: absolute;
-        top: 4.8rem;
-    }
+        margin-bottom: -10.5rem;
+     }
 
     .blog-main {
         padding: 0 38px;
     }
  }
- 
- .eleventy-plugin-youtube-embed {
-    margin-bottom: 2rem;
- }
 
  .post-body h2 {
     text-align: center;
     margin-bottom: 2.5rem;
+    font-size: 2.7rem;
  }
 
 .post-body iframe {
@@ -2994,6 +2981,29 @@ E. Template Specific Elements
     display: flex;
     opacity: 0.6;
 }
+.lets-connect {
+   margin-top: 50px;
+   display: flex;
+   justify-content: space-around;
+   flex-wrap: wrap;
+   gap: 22px;
+}
+
+@media (min-width: 768px) {
+   .lets-connect {
+       gap: 35px;
+   }
+}
+
+.lets-connect a:hover {
+  background: #f26c4f;
+}
+.my-14 {
+   margin: 50px 0;
+}
+.mb-14 {
+   margin-bottom: 56px;
+}
 
 @media (min-width: 768px) {
     .blog-main {
@@ -3003,11 +3013,15 @@ E. Template Specific Elements
     .blog-main h1 {
         font-size: 36px;
     }
-
+    .post-body h2 {
+        font-size: 3rem;
+     }
     .post-list {
         padding-top: 2.5rem;
     }
-
+    .post-main {
+        padding: 130px 1.2rem 3rem 1.2rem;
+     }
     .reaction {
         display: flex;  
     }
@@ -3026,24 +3040,11 @@ E. Template Specific Elements
         font-size: 22px;
     }
  }
-
- .lets-connect {
-    margin-top: 50px;
-    display: flex;
-    justify-content: space-around;
-    flex-wrap: wrap;
-    gap: 22px;
-}
-
-@media (min-width: 768px) {
-    .lets-connect {
-        gap: 35px;
+ @media (min-width: 2560px) {
+    .post-main {
+        max-width: 44.8%;
     }
-}
-
-.lets-connect a:hover {
-   background: #f26c4f;
-}
-.my-14 {
-    margin: 50px 0;
-}
+    .eleventy-plugin-youtube-embed {
+        margin-bottom: -17rem;
+     }
+ }
