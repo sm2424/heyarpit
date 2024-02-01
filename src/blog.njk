@@ -29,7 +29,7 @@ thumbnailimage: 'blog-thumbnail.png'
     {%- for post in collections.all -%}
     <li
       class="relative py-4 list-none">
-      <a class="text-white" href="{{ post.url | url }}">
+      <a class="text-white" href="{{ post.url | url }}" aria-label="post title">
         <div>
           <div>
             <h2 class="text-left mb-1 text-xl font-medium">{{ post.data.title }}</h2>
@@ -46,7 +46,7 @@ thumbnailimage: 'blog-thumbnail.png'
           <div class="post-tags text-xs opacity-60 mb-3">
             <div class="space-y-5 sm:space-y-0 flex flex-wrap space-x-3">
               {% for topic in post.data.tags %}
-              <a class="text-white" href="/topic/{{topic}}">#{{ topic }}</a>
+              <a class="text-white" href="/topic/{{topic}}" aria-label="topics">#{{ topic }}</a>
               {% endfor %}
             </div>
           </div>
@@ -71,7 +71,7 @@ thumbnailimage: 'blog-thumbnail.png'
             </div>
           </div>
         </div>
-        <a class="absolute top-0 left-0 min-w-full min-h-full" href="/post-one/"></a>
+        <a class="absolute top-0 left-0 min-w-full min-h-full" href="/post-one/" aria-label="post"></a>
       </a>
     </li>
     {%- endfor -%}
