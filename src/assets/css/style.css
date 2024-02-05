@@ -1766,6 +1766,14 @@ body.loading-done #ts-hero.ts-animate-hero-items .ts-social-icons {
     margin-bottom: .5rem;
 }
 
+.navbar-light .navbar-nav .nav-link {
+    color: #595959;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+    color: rgba(0,0,0);
+}
+
 [class*="navbar-expand"] .navbar-nav .nav-link {
     padding-top: .5rem;
     padding-bottom: .5rem;
