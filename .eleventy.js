@@ -18,6 +18,7 @@ module.exports = function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("./src/assets/js");
     eleventyConfig.addPassthroughCopy("./src/assets/pcss");
     eleventyConfig.addPassthroughCopy("./src/assets/php");
+    eleventyConfig.addPassthroughCopy("./src/robots.txt");
 
     eleventyConfig.addAsyncFilter("debug", (data) => {
         console.log(data)
