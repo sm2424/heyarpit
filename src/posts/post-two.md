@@ -1,7 +1,10 @@
 ---
 layout: 'layouts/post.njk' 
 title: post two 
-tags: post
+author: Nevo David
+date: "2022-05-15"
+tags: ['programming', 'ai', 'javascript']
+# reaction: ['👍','🔥','🙂']
 description: 'Instagram is a free photo and video sharing app available on iPhone and Android.'
 coverimage: 'instagram-coverimage.jpeg'
 thumbnailimage: 'instagram-thumbnail.png'

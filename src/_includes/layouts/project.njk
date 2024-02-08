@@ -1,0 +1,19 @@
+---
+layout: 'base.njk'
+permalink: '/project/{{ title | slug }}/index.html'
+---
+
+<main class="post-main mx-auto justify-center">
+    <div class="post-body text-justify">
+        <h2>
+            <strong>{{title}}</strong>
+        </h2>
+        <div class="w-full mb-14">
+            <img src="/assets/img/{{coverimage}}" alt=""width="100%" height="">
+        </div>
+
+        <div>
+            {{ content | safe }}
+        </div>
+    </div>
+</main>

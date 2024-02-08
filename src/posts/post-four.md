@@ -1,7 +1,10 @@
 ---
 layout: 'layouts/post.njk' 
 title: post four
-tags: post
+author: Shruti Kapoor
+date: "2022-12-21"
+tags: ['react', 'javascript', 'ai']
+# reaction: ['🙂', '🔥']
 description: 'WhatsApp About is a summary displayed on the profile of the account. It allows WhatsApp users to use text, quotes, emojis, and other characters to feed in the bio section.'
 coverimage: 'whatsaap-coverimage.jpg'
 thumbnailimage: 'whatsaap-thumbnail.png'

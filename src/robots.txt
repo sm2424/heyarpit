@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://heyarpit.pages.dev/sitemap.xml

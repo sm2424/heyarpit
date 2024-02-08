@@ -1,6 +1,6 @@
 ---
 layout: 'base.njk'
-permalink: '{{ title | slug }}/index.html'
+permalink: '/post/{{ title | slug }}/index.html'
 ---
 
 <main class="post-main mx-auto justify-center">
@@ -8,7 +8,16 @@ permalink: '{{ title | slug }}/index.html'
 
         {{ content | safe }}
 
+        <div class="flex space-x-4 h-8 relative text-white pt-5">
+            <div> 
+                <h2 class="font-semibold text-lg opacity-80" style="font-size: 25px; text-align: left;">Topics</h2>
+            </div>
+            <div class="space-y-5 sm:space-y-0">
+                {% for topic in tags %}
+                <a class="rounded-lg text-xs text-white font-bold hover:text-sky-500" href="/topic/{{topic}}"
+                    style="padding: 0.5rem 1rem; background: #343a40; ">{{ topic }}</a>
+                {% endfor %}
+            </div>
+        </div>
     </div>
 </main>
-
-
