@@ -504,3 +504,30 @@ function initOwl(){
         });
     }
 }
+document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a[href^='#']").forEach(link => {
+        link.addEventListener("click", function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute("href");  // e.g., "#about"
+            
+            if (window.location.pathname !== "/" && window.location.pathname !== "/") {
+                // Redirect to index.html with the hash
+                window.location.href = "/" + targetId;
+            } else {
+                // Scroll smoothly to the section
+                const section = document.querySelector(targetId);
+                if (section) {
+                    section.scrollIntoView({ behavior: "smooth" });
+                }
+            }
+        });
+    });
+
+    // Ensure correct scroll when arriving at index.html with a hash
+    if (window.location.hash) {
+        const section = document.querySelector(window.location.hash);
+        if (section) {
+            section.scrollIntoView({ behavior: "smooth" });
+        }
+    }
+});
