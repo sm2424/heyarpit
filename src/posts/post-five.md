@@ -7,6 +7,7 @@ tags: ['react', 'javascript', 'ai']
 description: 'Here’s the story of how I collaborated with Ratnam Jewellers to craft a winning strategy that continues to drive their success.'
 coverimage: 'whatsaap-coverimage.jpg'
 thumbnailimage: 'whatsaap-thumbnail.png'
+draft: true
 ---
 
 # A Journey: Crafting Success for Ratnam Jewellers in a Competitive Market
